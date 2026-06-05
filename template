@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>SRI PARAMAHAMSA NURSERY AND PRIMARY SCHOOL</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f7f8fc;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+background:#0b3d91;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+color:white;
+font-size:22px;
+font-weight:700;
+}
+
+.menu a{
+color:white;
+margin-left:22px;
+text-decoration:none;
+font-weight:600;
+}
+
+.menu a:hover{
+color:#ffb400;
+}
+
+/* HERO */
+
+.hero{
+
+background:
+linear-gradient(
+rgba(11,61,145,.90),
+rgba(11,61,145,.90)
+),
+
+url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80");
+
+background-size:cover;
+
+padding:90px 8%;
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+align-items:center;
+
+gap:50px;
+
+color:white;
+
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#ffb400;
+}
+
+.hero p{
+line-height:1.9;
+margin-bottom:25px;
+}
+
+.btn{
+border:2px solid white;
+display:inline-block;
+padding:14px 28px;
+border-radius:8px;
+}
+
+.hero img{
+width:100%;
+border-radius:18px;
+}
+
+/* CARDS */
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+}
+
+.box{
+padding:45px;
+color:white;
+}
+
+.pink{
+background:#ff2f75;
+}
+
+.orange{
+background:#f39c12;
+}
+
+.cyan{
+background:#42cfd8;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1.2fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.grid img{
+width:100%;
+border-radius:16px;
+}
+
+.title{
+font-size:36px;
+margin-bottom:25px;
+}
+
+.text{
+line-height:2;
+color:#666;
+}
+
+.icon-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.icon-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:16px;
+
+box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+text-align:center;
+
+}
+
+.icon{
+font-size:46px;
+margin-bottom:12px;
+}
+
+/* TABLE */
+
+table{
+
+width:100%;
+
+background:white;
+
+border-collapse:collapse;
+
+margin-top:30px;
+
+overflow:hidden;
+
+}
+
+th{
+
+background:#0b3d91;
+
+color:white;
+
+}
+
+th,td{
+
+padding:18px;
+
+text-align:center;
+
+}
+
+tr:nth-child(even){
+
+background:#f6f8ff;
+
+}
+
+/* CONTACT */
+
+.contact{
+
+background:#0b3d91;
+
+color:white;
+
+padding:70px;
+
+text-align:center;
+
+}
+
+.contact p{
+
+margin-top:12px;
+
+}
+
+footer{
+
+background:#082d6f;
+
+color:white;
+
+padding:20px;
+
+text-align:center;
+
+}
+
+@media(max-width:900px){
+
+.hero,
+.grid,
+.features{
+
+grid-template-columns:1fr;
+
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.menu{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+SRI PARAMAHAMSA SCHOOL
+
+</div>
+
+<div class="menu">
+
+<a href="#about">ABOUT</a>
+
+<a href="#academics">ACADEMICS</a>
+
+<a href="#activities">ACTIVITIES</a>
+
+<a href="#fees">FEES</a>
+
+<a href="#contact">CONTACT</a>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>
+
+WELCOME TO
+
+<span>SRI PARAMAHAMSA</span>
+
+</h1>
+
+<p>
+
+Providing quality education with values, creativity and overall student development.
+
+</p>
+
+<div class="btn">
+
+TAKE A TOUR
+
+</div>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80">
+
+</div>
+
+</section>
+
+<section class="features">
+
+<div class="box pink">
+
+<h2>Student Events</h2>
+
+<p>Celebrations, cultural events and competitions.</p>
+
+</div>
+
+<div class="box orange">
+
+<h2>Classroom Stories</h2>
+
+<p>Interactive and engaging learning.</p>
+
+</div>
+
+<div class="box cyan">
+
+<h2>Teachers Profile</h2>
+
+<p>Dedicated and experienced faculty.</p>
+
+</div>
+
+</section>
+
+<section class="section" id="about">
+
+<div class="grid">
+
+<div>
+
+<h2 class="title">
+
+ABOUT US
+
+</h2>
+
+<p class="text">
+
+SRI PARAMAHAMSA NURSERY AND PRIMARY SCHOOL is committed to providing quality education in a safe, caring and inspiring environment.
+
+Our school develops knowledge, discipline, confidence and creativity while building strong values.
+
+Students receive individual attention and are encouraged to participate in academics, sports and co-curricular activities.
+
+We believe education should prepare children for lifelong learning and personal growth.
+
+</p>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80">
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="academics">
+
+<h2 class="title">
+
+ACADEMICS
+
+</h2>
+
+<p class="text">
+
+Our academic curriculum builds strong foundations for future success.
+
+</p>
+
+<div class="icon-grid">
+
+<div class="icon-card">
+
+<div class="icon">🎓</div>
+
+<h3>Kindergarten</h3>
+
+<p>Play-based and joyful learning.</p>
+
+</div>
+
+<div class="icon-card">
+
+<div class="icon">📘</div>
+
+<h3>Primary (1–5)</h3>
+
+<p>Language, Mathematics and Science.</p>
+
+</div>
+
+<div class="icon-card">
+
+<div class="icon">📚</div>
+
+<h3>Smart Learning</h3>
+
+<p>Interactive and practical education.</p>
+
+</div>
+
+<div class="icon-card">
+
+<div class="icon">⭐</div>
+
+<h3>Overall Development</h3>
+
+<p>Focus on knowledge and values.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="activities">
+
+<h2 class="title">
+
+CO-CURRICULAR ACTIVITIES
+
+</h2>
+
+<p class="text">
+
+Activities designed for personality and leadership development.
+
+</p>
+
+<div class="icon-grid">
+
+<div class="icon-card">
+<div class="icon">🧘</div>
+<h3>Yoga</h3>
+<p>Improves concentration and health.</p>
+</div>
+
+<div class="icon-card">
+<div class="icon">🥋</div>
+<h3>Silambam</h3>
+<p>Traditional martial arts training.</p>
+</div>
+
+<div class="icon-card">
+<div class="icon">💻</div>
+<h3>Computer Class</h3>
+<p>Digital learning and computer skills.</p>
+</div>
+
+<div class="icon-card">
+<div class="icon">💃</div>
+<h3>Dance</h3>
+<p>Creativity and cultural expression.</p>
+</div>
+
+<div class="icon-card">
+<div class="icon">🏃</div>
+<h3>Physical Training</h3>
+<p>Fitness and teamwork.</p>
+</div>
+
+<div class="icon-card">
+<div class="icon">🎖</div>
+<h3>Drill</h3>
+<p>Discipline and leadership.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="fees">
+
+<h2 class="title">
+
+FEES STRUCTURE
+
+</h2>
+
+<table>
+
+<tr>
+
+<th>Class</th>
+
+<th>Yearly Fees</th>
+
+</tr>
+
+<tr>
+
+<td>KG</td>
+
+<td>₹12,100</td>
+
+</tr>
+
+<tr>
+
+<td>Classes 1–5</td>
+
+<td>₹13,200</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>CONTACT</h2>
+
+<p>📍 SRI PARAMAHAMSA NURSERY AND PRIMARY SCHOOL</p>
+
+<p>📞 +91 8072080451</p>
+
+<p>✉ muthaiah@gmail.com</p>
+
+</section>
+
+<footer>
+
+© 2026 SRI PARAMAHAMSA NURSERY AND PRIMARY SCHOOL
+
+</footer>
+
+</body>
+
+</html>
